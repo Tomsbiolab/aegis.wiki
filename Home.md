@@ -30,6 +30,11 @@ The foundation of Aegis is its sophisticated class system, which models the hier
 
 To install Aegis, you can clone its GitHub repository and install dependencies using `pip`. It is designed to be used as a library in Python scripts, with examples provided for loading an annotation and extracting gene sequences.
 
+#### **Tutorial**
+
+See our [tutorial](../Tutorial) section for detailed and interactive code examples
+
+
 #### **Contributions and Licensing**
 
 Contributions to Aegis are welcomed through pull requests or by opening issues on the GitHub repository. Aegis is licensed under the **GNU General Public License v3.0**.
