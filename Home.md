@@ -1,7 +1,3 @@
-Here is a small introduction wiki page for Aegis:
-
----
-
 ### **Aegis: Annotation Extraction Genomic Integration Suite**
 
 **Aegis** is a **powerful and flexible Python-based suite designed for the manipulation, analysis, and integration of genomic annotations**. It offers a robust, object-oriented framework for handling genomic data, facilitating complex analyses and data transformations through intuitive, high-level commands.
