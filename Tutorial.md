@@ -6,5 +6,5 @@ Welcome to the Aegis tutorial section! Here, you will find guided examples on ho
 
 This introductory tutorial will guide you through the fundamental steps of initializing Aegis, loading a genome sequence, and parsing a GFF3 annotation file. You will learn how to create **`Genome` and `Annotation` objects**, which are the cornerstone for all subsequent analyses in Aegis. We will then demonstrate how to **generate and export basic gene sequences**, providing a hands-on understanding of Aegis's core functionalities.
 
-**Try it out in Google Colab:**
-Access an interactive version of this tutorial [here](https://colab.research.google.com/drive/1UzJJ43ZCwxgitxHCvEDUwyBXT0cpJcUs)
+Try it out in an iPython Notebook:
+Access an interactive version of this tutorial [here](https://github.com/Tomsbiolab/aegis/blob/main/notebook/Tutorial1.ipynb)
