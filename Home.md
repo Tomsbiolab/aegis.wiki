@@ -32,7 +32,7 @@ To install Aegis, you can clone its GitHub repository and install dependencies u
 
 #### **Tutorial**
 
-See our [tutorial](../Tutorial) section for detailed and interactive code examples
+See our [tutorial](../wiki/Tutorial) section for detailed and interactive code examples
 
 
 #### **Contributions and Licensing**
