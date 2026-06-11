@@ -26,10 +26,6 @@ The foundation of Aegis is its sophisticated class system, which models the hier
 *   **`Exon`, `CDS`, `UTR`, `Intron`**: Represent sub-features of a transcript.
 *   **`Protein`, `Promoter`**: Represent other biological features.
 
-#### **Getting Started**
-
-To install Aegis, you can clone its GitHub repository and install dependencies using `pip`. It is designed to be used as a library in Python scripts, with examples provided for loading an annotation and extracting gene sequences.
-
 #### **Tutorial**
 
 See our [tutorial](../wiki/Tutorial) section for detailed and interactive code examples
